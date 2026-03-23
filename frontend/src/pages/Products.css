@@ -1,0 +1,80 @@
+/* src/pages/Products.css */
+
+.products-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.title {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.btn-add {
+  margin-bottom: 20px;
+  padding: 10px 15px;
+  background-color: #28a745; /* Màu xanh lá */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-add:hover {
+  background-color: #218838;
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.products-table th, 
+.products-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+.products-table th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.btn-view, .btn-edit, .btn-delete {
+  padding: 6px 12px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-view {
+  background-color: #17a2b8; /* Xanh lơ */
+}
+
+.btn-edit {
+  background-color: #ffc107; /* Vàng cam */
+  color: #333; /* Chữ đen cho dễ đọc trên nền vàng */
+}
+
+.btn-delete {
+  background-color: #dc3545; /* Đỏ */
+}
+
+.btn-view:hover { background-color: #138496; }
+.btn-edit:hover { background-color: #e0a800; }
+.btn-delete:hover { background-color: #c82333; }
+
+.text-error {
+  color: red;
+  font-weight: bold;
+}
+
+.text-empty {
+  text-align: center;
+  font-style: italic;
+  color: #666;
+}
